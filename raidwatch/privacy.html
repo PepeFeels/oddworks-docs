@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Oddworks RAIDWATCH</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header><a class="brand" href="index.html">Oddworks RAIDWATCH</a><nav aria-label="RAIDWATCH"><a href="index.html">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav></header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>RAIDWATCH is operated by PepeFeels, the data controller. Effective 19 December 2026.</p>
+
+    <h2>Data and purposes</h2>
+    <p>Discord provides server, channel and role information and the information needed to handle slash commands. We use interaction information in memory to check permissions and act on the command. We do not retain command payloads, caller IDs or display names in the application database. The bot does not subscribe to message events or cache messages. When an administrator explicitly requests panel recovery using a message ID, the bot can read that single message to verify it.</p>
+    <p>The SQLite database stores the server ID, selected channel ID, panel message ID, enabled state, last successful update, fixed error messages and temporary delivery recovery fields. It also stores the application bot ID and a migration marker. These records let us keep each server's panel separate, recover after interruptions and avoid duplicate messages. The image is rendered from a bundled catalogue of public raid times.</p>
+
+    <h2>Legal bases</h2>
+    <p>Where the GDPR applies, we rely on our legitimate interests in providing the service requested by server administrators, checking command permissions, operating and securing the panels, and responding to support requests. We process information to handle data protection requests when necessary to comply with our legal obligations.</p>
+
+    <h2>Recipients, storage and international transfers</h2>
+    <p>Discord receives the panel and command responses. Users with access to the chosen channel can see the panel and its last publication time. Command responses use Discord's private interaction response feature. Discord processes platform activity, including private support messages sent through Discord, under its <a href="https://discord.com/privacy/policy/">Privacy Policy</a>. That policy describes Discord’s international processing and the safeguards it uses.</p>
+    <p>The production service and infrastructure backups are located in Sweden. We restrict access to service records and backups. Our application database, routine application journal and local recovery backups are encrypted at rest on the service volume.</p>
+    <p>GitHub Pages hosts the public documentation and logs visitor IP addresses for security. The Oddworks pages do not run their own analytics. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for GitHub’s processing and international transfers. Contact the operator for information about applicable transfer safeguards.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Server settings remain while the app is installed, including while updates are paused. A successful, confirmed <code>/raidwatch reset</code> removes the known panel and its settings. Removing the app deletes the server settings when the bot receives the removal event, or when it next fully reconnects if it was offline. A temporary Discord outage does not delete settings. A moderator can delete a panel message that remains in Discord.</p>
+    <p>Routine application backups are eligible for removal after 13 days and archived application journals after 12 days, with a normal 14-day retention limit. Infrastructure recovery copies follow a separate rotating schedule, retaining the most recent, daily, weekly and monthly recovery points. Some historical recovery copies may be retained longer, including protected copies needed for recovery or investigation. Their retention is reviewed separately based on recovery needs, security and applicable data protection obligations. We review relevant copies when a deletion or correction request is received, and apply later deletions and corrections before restoring service from a backup.</p>
+
+    <h2>Your rights</h2>
+    <p>Where applicable, you can request access, correction, erasure or restriction of processing, object to processing based on legitimate interests and complain to a competent data protection authority, including the <a href="https://www.imy.se/en/">Swedish Authority for Privacy Protection (IMY)</a>. We may ask for information reasonably needed to verify a request.</p>
+
+    <h2>Support and private contact</h2>
+    <p>For support and privacy requests, join the <a href="https://discord.gg/Tzb896KK5M">Oddworks Discord support server</a> and contact PepeFeels privately. Identify RAIDWATCH and wait for private instructions before sharing personal information. Keep personal information out of public support channels.</p>
+    <p>We delete the records we control for closed contact cases 30 days after the case is closed. Discord describes how it handles messages and platform data in its own privacy policy.</p>
+  </main>
+  <footer><p>Oddworks RAIDWATCH</p></footer>
+</body>
+</html>

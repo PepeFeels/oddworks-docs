@@ -1,33 +1,43 @@
 <!doctype html>
-<html lang="sv">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Installationsguide · Oddworks RAIDWATCH</title>
+  <title>Installation guide · Oddworks RAIDWATCH</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
   <header><a class="brand" href="index.html">Oddworks RAIDWATCH</a><nav aria-label="RAIDWATCH"><a href="../">Oddworks</a><a href="index.html">RAIDWATCH</a></nav></header>
   <main>
-    <h1>Installera RAIDWATCH</h1>
-    <p><a class="button" href="https://discord.com/oauth2/authorize?client_id=1581306933103562902&amp;scope=bot%20applications.commands&amp;permissions=35840&amp;integration_type=0">Installera RAIDWATCH på Discord</a></p>
+    <h1>Install RAIDWATCH</h1>
+    <p><a class="button" href="https://discord.com/oauth2/authorize?client_id=1581306933103562902&amp;scope=bot%20applications.commands&amp;permissions=35840&amp;integration_type=0">Add RAIDWATCH to Discord</a></p>
     <ol>
-      <li>Välj en server där du har Hantera server eller Administratör.</li>
-      <li>Ge botten Visa kanal, Skicka meddelanden och Bifoga filer i panelkanalen. Kontrollera kanalöverstyrningarna om serverns standardrättigheter inte räcker.</li>
-      <li>Kör <code>/raidwatch setup</code> och välj en text- eller annonskanal. Kör <code>/raidwatch status</code> för att se aktuell panel och senaste uppdatering.</li>
+      <li>Choose a server where you have Manage Server or Administrator permission.</li>
+      <li>In the selected text channel, allow RAIDWATCH View Channel, Send Messages and Attach Files. Check channel overrides if needed. If recovery by message ID is needed, allow Read Message History in that channel.</li>
+      <li>Run <code>/raidwatch setup</code> and select a text or announcement channel. The panel updates every minute.</li>
+      <li>Run <code>/raidwatch status</code> to check the configuration and latest successful update.</li>
     </ol>
-    <h2>Kommandon</h2>
+    <h2>Commands</h2>
+    <p>Every command is under <code>/raidwatch</code> and requires Manage Server or Administrator permission. Responses are private.</p>
     <ul>
-      <li><code>setup</code> väljer kanal och startar uppdateringarna.</li>
-      <li><code>channel</code> byter kanal.</li>
-      <li><code>status</code> visar panelens konfiguration.</li>
-      <li><code>refresh</code> uppdaterar panelen direkt.</li>
-      <li><code>repair</code> reparerar panelen eller kontrollerar ett osäkert publiceringsförsök.</li>
-      <li><code>disable</code> pausar uppdateringarna och behåller konfigurationen.</li>
-      <li><code>reset</code> tar bort panelen och inställningarna efter bekräftelse.</li>
-      <li><code>help</code> visar hjälp och kommandon.</li>
+      <li><code>setup</code> selects a channel and enables updates.</li>
+      <li><code>channel</code> changes the selected channel.</li>
+      <li><code>status</code> shows the configuration and update status.</li>
+      <li><code>refresh</code> updates the panel immediately.</li>
+      <li><code>repair</code> restores a missing panel or recovers an interrupted setup. Supply the existing message ID if requested, or confirm that no panel was posted after checking the channel.</li>
+      <li><code>disable</code> pauses updates and keeps the configuration. Use <code>setup</code> to resume.</li>
+      <li><code>reset</code> deletes the panel and saved settings after confirmation.</li>
+      <li><code>help</code> displays setup instructions.</li>
     </ul>
-    <p>Om appkommandona saknas, kontrollera serverns app- och kanalbehörigheter. Vid okänt publiceringsresultat visar <code>/raidwatch status</code> hur panelen kan återställas.</p>
+    <p>If commands are missing, check Discord's application-command permissions. If the panel is missing, use <code>status</code> before <code>repair</code>.</p>
+    <h2 lang="sv">Installation på svenska</h2>
+    <ol lang="sv">
+      <li>Installera via länken ovan på en server där du har Hantera server eller Administratör.</li>
+      <li>Ge botten Visa kanal, Skicka meddelanden och Bifoga filer i panelkanalen. Vid återställning med meddelande-ID behövs även Läs meddelandehistorik.</li>
+      <li>Kör <code>/raidwatch setup</code> och välj kanal. Panelen uppdateras varje minut.</li>
+      <li>Använd <code>status</code> för status, <code>channel</code> för kanalbyte, <code>refresh</code> för direkt uppdatering, <code>repair</code> för reparation, <code>disable</code> för paus, <code>reset</code> för bekräftad borttagning och <code>help</code> för hjälp.</li>
+    </ol>
+    <p><a href="https://discord.gg/Tzb896KK5M">Oddworks support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
   </main>
   <footer>Oddworks RAIDWATCH</footer>
 </body>
